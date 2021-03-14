@@ -1,6 +1,6 @@
 Welcome to the Aphros wiki!
 
-Catalog of simulations in [Aphros Explorer](https://cselab.github.io/aphros/wasm/aphros.html).
+Catalog of simulations in [Aphros Explorer](https://cselab.github.io/aphros/wasm/aphros.html)
 
 1. [Lid-driven cavity](https://cselab.github.io/aphros/wasm/aphros.html?config=M4UwLgBMYE4JYDsDmEBudgFcCGAbCARAFCoD2MYcAxnGAJ4QDeRokqIVbemIwEAtAEYADBFEiW4NB0hVSucnwAkAYQBGuHhFUB3ABa0Q2lTBAATSWxkRSAB2w1KvCIJcuiAXyLFLEM6UwNIxAADzAQBEhBIl9oeGQINSoAfXswPUJEXEQQIh08fFEipiIIRNIQsSrxYU88grdi5jK1CqrXGpcQfgA2Op8AYggAJSMAZgAmYVrWPwCgiABbTA6AOmnhMcEJgFYiIA)
 1. [Bubble coalescence](https://cselab.github.io/aphros/wasm/aphros.html?config=M4UwLgBMYE4JYDsDmEBudgFcCGAbCARAFBGoD2MYcAxnGAJ4QDeRokqI17emIwEAWgBMEAAwQhrcGk6RqZXBX4ASAMIAjXLwhqA7gAs6IHapggAJlPayIZAA7ZaVPhACMbt0QC-JcloC2xgBmMI5UZAjMVjJcaDwu4q7RHLHyijAqqkhmIJFq2SC5yTb2jnRwCZ4-xNHmZJiaxsBwSP7YnmxQsIgoiHQA-qhBELgYYNHQ8MgjY_0OYPqEiKMIIEQQUHb6IGYQAMweACwbnhvAWzvGAKxHJ0k1nXUNuMYw-mQiogB0okmP9Y0IP5MJ8fkkgA=)
