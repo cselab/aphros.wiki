@@ -1,6 +1,6 @@
 # Interactive fluid dynamics 
 
-[Aphros Explorer](https://cselab.github.io/aphros/wasm/aphros.html) 
+[Aphros Explorer](https://cselab.github.io/aphros/wasm/aphros.html?config=M4UwLgBMYE4JYDsDmEBudgFcCGAbCARAFCoD2MYcAxnGAJ4QDeRokqIVbemIwEAtAEYADBFEiW4NB0hVSucnwAkAYQBGuHhFUB3ABa0Q2lTBAATSWxkRSAB2w1KvCIJcuiAXyLFLEM6UwNIxAADzAQBEhBIl9oeGQINSoAfXswPUJEXEQQIh08fFEipiIIRNIQsSrxYU88grdi5jK1CqrXGpcQfgA2Op8AYggAJSMAZgAmYVrWPwCgiABbTA6AOmnhMcEJgFYiIA) 
 
 # Catalog of simulations
 
