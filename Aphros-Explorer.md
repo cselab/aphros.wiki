@@ -1,5 +1,6 @@
 Interactive fluid solver [Aphros Explorer](https://cselab.github.io/aphros/wasm/aphros.html) running in the web browser.
-Configured with plain text as described in the [documentation](https://cselab.github.io/aphros/wasm/aphros_doc.html).
+The plain text configuration described in [documentation](https://cselab.github.io/aphros/wasm/aphros_doc.html)
+is encoded in the URL for easy sharing.
 
 ## Gallery of simulations
 
