@@ -30,7 +30,7 @@ Contributions are welcome! Add your configuration here.
 
 1. [Lid-driven cavity with free-slip walls](https://cselab.github.io/aphros/wasm/aphros.html?config=M4UwLgBMYE4JYDsDmEBudgFcCGAbCARAFCoD2MYcAxnGAJ4QDeRokqIVbemIwEAtAEYADBFEiW4NB0hVSucnwAkAYQBGuHhFUB3ABa0Q2lTBAATSWxkRSAB2w1KvCIJcuiAXyLFLEM6UwNIxAADzAQBEhBIl9oeGQINSoAfXswPUJEXEQQIh08fFEipiIIRNIQsSrxYU88grdi5jK1CqrXGpcQfgA2OuBs23zcfGbyyuLxbp6XWq8BuCGGsdbKjvbp2f7B4dHS8er2qd66nwBiCAAlIwBmACZhWtY_AKCIAFtMDoA6R-EbwR3ACsRCAA)
 
-    <img src=https://cselab.github.io/aphros/images/explorer/cavity.png width=150>
+    <img src=https://cselab.github.io/aphros/images/explorer/cavity_slip.png width=150>
 
 
 1. [Drop oscillations](https://cselab.github.io/aphros/wasm/aphros.html?config=M4UwLgBMYE4JYDsDmEBudgFcCGAbCARAFCoD2MYcAxnGAJ4QDeREU4aIVkqemIwEALQAmCAAYIwlm26dIVUrnICAJAGEARrj4R1AdwAWtELrUwQAE2mhZXCKQAO2GpX4QAjB49EAvkRKKmAC2JgBmMM6UpAhM1uyocmi8bhLucbbyisqmSOYgMeq5IPnpHHaOzrRwKeIAdFJ-xEQ2EBakmFomIAAeYPmQABzN7G0duCbAcEhB2BAArGLDkNDwyBCItAD6qKEQuBhgS1CwiCj70JtOYAaEiPsIINYOBiDmEAAsH14AzF5pTS1Rp0IDADKRRO5FoD2sCgpgIf4WitTlB9hZXgJiKxJtNZqkxBIsDBQs4TH0EJNotI4aIJHM0BgFJN6EQCEA===)
