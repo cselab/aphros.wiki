@@ -2,7 +2,7 @@ Interactive fluid solver [Aphros Explorer](https://cselab.github.io/aphros/wasm/
 
 ## Catalog of simulations
 
-Contributions are welcome! Add your configuration here.
+Contributions are welcome! Any GitHub user can add a configuration here.
 
 1. [Lid-driven cavity](https://cselab.github.io/aphros/wasm/aphros.html?config=M4UwLgBMYE4JYDsDmEBudgFcCGAbCARAFCoD2MYcAxnGAJ4QDeREU4aIVkqemIwEALQBGAAwRxYlm26dIVUrnICAJAGEARrj4R1AdwAWtELrUwQAE2mhZXCKQAO2GpX4Rh790QC-RYkRsIC1JMLRMQAA8wEARIYSIA9mh4ZAgNKgB9JzADQkRcRBAiPTx8cXKmaQ1SCIk6yVEfYtLPCuZWatrJOrF3EEEANib_AGIIACUTAGYAJlFGwODQ3BMAW0wPUQA6edEp4RmAViIgA=)
 
