@@ -6,39 +6,39 @@ Contributions are welcome! Add your configuration here.
 
 1. [Lid-driven cavity](https://cselab.github.io/aphros/wasm/aphros.html?config=M4UwLgBMYE4JYDsDmEBudgFcCGAbCARAFCoD2MYcAxnGAJ4QDeREU4aIVkqemIwEALQBGAAwRxYlm26dIVUrnICAJAGEARrj4R1AdwAWtELrUwQAE2mhZXCKQAO2GpX4Rh790QC-RYkRsIC1JMLRMQAA8wEARIYSIA9mh4ZAgNKgB9JzADQkRcRBAiPTx8cXKmaQ1SCIk6yVEfYtLPCuZWatrJOrF3EEEANib_AGIIACUTAGYAJlFGwODQ3BMAW0wPUQA6edEp4RmAViIgA=)
 
-    <img src=https://cselab.github.io/aphros/images/explorer/cavity.png width=200>
+    <img src=https://cselab.github.io/aphros/images/explorer/cavity.png width=150>
 
 1. [Bubble coalescence](https://cselab.github.io/aphros/wasm/aphros.html?config=M4UwLgBMYE4JYDsDmEBudgFcCGAbCARAFCoD2MYcAxnGAJ4QDeREU4aIVkqemIwEALQAmCAAYIwlm26dIVUrnICAJAGEARrj4R1AdwAWtELrUwQAE2mhZXCKQAO2GpX4QAjB49EAvkRKKmAC2JgBmMM6UpAhM1uyocmi8bhLucbbyisqmSOYgMeq5IPnpHHaOzrRwKd5-xEQ2EBakmFomIAAeYPmQABz-jc2tuCbAcEhB2N6N0PDIEIi0APqooRC4GGAN7LOIKBvQS05gBoSIGwgg1g4GIOYQAMxeACys3qzAN3cmAKwvb2l6oMWm0IDADKRRGIAHRiNLA4YmIKYKGwtJAA=)
 
-    <img src=https://cselab.github.io/aphros/images/explorer/coalescence.png width=200>
+    <img src=https://cselab.github.io/aphros/images/explorer/coalescence.png width=150>
 
 1. [Impulsively started cylinder](https://cselab.github.io/aphros/wasm/aphros.html?config=M4UwLgBMYE4JYDsDmEBudgFcCGAbCARAFCoD2MYcAxnGAJ4QDeREU4aIVkqemIwEALQBGCAAYIwlm26dIVUrnICAJAGEARrj4R1AdwAWtELrUwQAE2mhZXCKQAO2GpX6T3UgL5EiIALYalhAAZjDOlKQITNbsqHJovG4SUqw2HHYKSjCqakhhDOp52HQxtpCOzrRwbqJiRN7ERGkWpJhaJiAAHmAgCJAArE3siJC92O0A-v6BFpJDkCMQBnQO5hMOIPCkFtQTnXNpi8urIOubcNu7DFKHfRBjk9gWcVwXUXXzULCIKIi0E6hghAAF6bUifaDwZAcXATP6QTAIODBch-T4vWT4WqfFptXAmPyYWoAOjEYikEO-0JAGgmuAwYHW2DABkIiHpCBA1gcBk2JmExIA7P0IAAmYki5JERoAYggCEwfnOVDwONa7SWKzWwDofj8EzAikkIEEos-Ry1px1eomfmwnWMMEkZLqzXV-IgFjAEjEpOEQA==)
 
-    <img src=https://cselab.github.io/aphros/images/explorer/cylinder.png width=200>
+    <img src=https://cselab.github.io/aphros/images/explorer/cylinder.png width=150>
 
 1. [Drop impact without coalescence](https://cselab.github.io/aphros/wasm/aphros.html?config=M4UwLgBMYE4JYDsDmEBudgFcCGAbCARAFCoD2MYcAxnGAJ4QDeREU4aIVkqemIwEALQBGAAwRxYlm26dIVUrnICAJAGEARrj4R1AdwAWtELrUwQAE2mhZXCKQAO2GpX4Rh790QC-REoswAWxMAMxhnSlIEJmt2VDk0XjdJWNt5RWVTJHMQaPVskFzUjjtHZ1o4ZIkAOgBWHyJiIhsIREgDOgdzAH0HEHhSC2pugA8vZvYLUkwtExARsFzIYT8W6HhkVoRabtQQiFwMMAnIdcQUQ-he7DADQkRDhBBpDVIx8Q_3D7qJawcDfomUQ_YEADgkNWE9SaLSmM1wJhgBlIHhWsOmswgSNIACYIDiThA4ZjApgPMDRGjJhiERBSXiKQTCcTacA4EhAthIYT4nZsth0PQISJRKtqfCTFQQrhoDV6mtYOcINgLLzIghusBFPEYGhSCFAkA===)
 
-    <img src=https://cselab.github.io/aphros/images/explorer/drop.png width=200>
+    <img src=https://cselab.github.io/aphros/images/explorer/drop.png width=150>
 
 1. [Stokes flow past a cylinder](https://cselab.github.io/aphros/wasm/aphros.html?config=M4UwLgBMYE4JYDsDmEBudgFcCGAbCARAFAAOMIwW5EA3kRFOGiAMaSp6YUQC0AjBAAMEPvUbtWkFgHtc0mMAgASAMIAjXF2UqA7gAs4YENvIATMaAlsI0kthaG43AS6IBfIkRABbNSFMQAGYw9mBw0gi0Fkyokmic3MKiDJbM1jJyCtpIIQCe2XnRVpC29o7OQu5ExESpptKYGsYgAB5GCJAArLVMiJAgCNhNAPo-fgGiqX0QerlkIMMkIPDSpnAswy0iPZDTs_OLy-FrG_mTvR0QA0O4C9imsWzhkYKedQ1NEN6YAoIAdOdihActh0GAzpUdlBYIgUCA1MNcBgwItsGA9IREEiECBaiQ9MtjAAmP6dCAkslJapvC6QaDSADWziIQA==)
 
-    <img src=https://cselab.github.io/aphros/images/explorer/stokes.png width=200>
+    <img src=https://cselab.github.io/aphros/images/explorer/stokes.png width=150>
 
 1. [Falling drops generated periodically](https://cselab.github.io/aphros/wasm/aphros.html?config=M4UwLgBMYE4JYDsDmEBudgFcCGAbCARAFBGoD2MYcAxnGAJ4QDeRokqI17emIwEAWgCMABghjRrcGk6RqZXBX4ASAMIAjXLwhqA7gAs6IHapggAJlPayIZAA7ZaVPhCGvXRAL4lyWgLbGAGYwjlRkCMxWMlxoPC4SURwx8oowKqpIZiARapkg2Yk29o50cPHiAHQArF5ExFGIkPr0dmYA-nYg8GTmNG0AHh5R5mSYmsYg_WDZkEIkbFCwiCiIdG2ogRC4GGBR0PDIWzsd2GD6hIjbCCBEEBDqZINiz67PFQBM4nXz0o22mGA7ACPAsRmNcMZzJg_HY2oEyrhzG0wBIQJJQaNxhAoTC4QikeZZmiRD9IH9sthxm11GMkNkQdIwViaeo6Qhkc9hpiIfdadk2oTKjUFvtlrzWfyHGcIJdEMYRNVKgAOcSVOYLP7AfTYGCdCJzUnY7nGGD6MhudWM40QU1kT7vLng4x-TBuBUiS2QJk8l2fd0Ox1Y4BwJB-bBqwoxTLYdAMVXCEmBnnUQK4aBCvZLQ7YcxJMLs4AKDgwNBkQIkIhAA==)
 
-    <img src=https://cselab.github.io/aphros/images/explorer/drop_gen.png width=200>
+    <img src=https://cselab.github.io/aphros/images/explorer/drop_gen.png width=150>
 
 1. [Lid-driven cavity with free-slip walls](https://cselab.github.io/aphros/wasm/aphros.html?config=M4UwLgBMYE4JYDsDmEBudgFcCGAbCARAFCoD2MYcAxnGAJ4QDeRokqIVbemIwEAtAEYADBFEiW4NB0hVSucnwAkAYQBGuHhFUB3ABa0Q2lTBAATSWxkRSAB2w1KvCIJcuiAXyLFLEM6UwNIxAADzAQBEhBIl9oeGQINSoAfXswPUJEXEQQIh08fFEipiIIRNIQsSrxYU88grdi5jK1CqrXGpcQfgA2OuBs23zcfGbyyuLxbp6XWq8BuCGGsdbKjvbp2f7B4dHS8er2qd66nwBiCAAlIwBmACZhWtY_AKCIAFtMDoA6R-EbwR3ACsRCAA)
 
-    <img src=https://cselab.github.io/aphros/images/explorer/cavity.png width=200>
+    <img src=https://cselab.github.io/aphros/images/explorer/cavity.png width=150>
 
 
 1. [Drop oscillations](https://cselab.github.io/aphros/wasm/aphros.html?config=M4UwLgBMYE4JYDsDmEBudgFcCGAbCARAFCoD2MYcAxnGAJ4QDeREU4aIVkqemIwEALQAmCAAYIwlm26dIVUrnICAJAGEARrj4R1AdwAWtELrUwQAE2mhZXCKQAO2GpX4QAjB49EAvkRKKmAC2JgBmMM6UpAhM1uyocmi8bhLucbbyisqmSOYgMeq5IPnpHHaOzrRwKeIAdFJ-xEQ2EBakmFomIAAeYPmQABzN7G0duCbAcEhB2BAArGLDkNDwyBCItAD6qKEQuBhgS1CwiCj70JtOYAaEiPsIINYOBiDmEAAsH14AzF5pTS1Rp0IDADKRRO5FoD2sCgpgIf4WitTlB9hZXgJiKxJtNZqkxBIsDBQs4TH0EJNotI4aIJHM0BgFJN6EQCEA===)
 
-    <img src=https://cselab.github.io/aphros/images/explorer/drop_osc.png width=200>
+    <img src=https://cselab.github.io/aphros/images/explorer/drop_osc.png width=150>
 
 
 1. [Drop break up](https://cselab.github.io/aphros/wasm/aphros.html?config=M4UwLgBMYE4JYDsDmEBudgFcCGAbCARAFCoi4D2AxnGAJ4QAeEA3kRFOGiJZKnpiGAQAtAEYIABgii2HXt0iVyFGEIAkAYQBGuARE0B3ABY0Q-jTBAATWaHk8I5AA7ZqYOIOleZAXyIllTABbMwAzGFd3cgQWW05SBz5dTykZdjsuByUVdQ0kSxAYzXyQQrj7SGdXGg8hKQkAOglfImIiDMRIaHIAa08ZDKtyTB0zEAYwQsgBzk6II1onSwB9JxB4cis4SmWmGa7YRBQtHZcwI0JEXEQQIgM8fHrJFggtciYn1Kk_e9x8cSezFe72eAOkqRAwgAbBAfg8RGCpEC3h9nl9pJCYX42h0EAdev12pwhiNcGYgphxPsICTRhAKQAmaT-QbDOnAOBIILYSRNZpEg7wZAQRA0ZaoUIQa7QAVQQ7C6VgVbYc6XBDXBC3dJOIzrMyNACsvKNAKaMMaEhhMhxnGgQpQwGuVnWQmI6U53LRDXEWBgoVcZkmCA50VkjN5VKkVhgzjQGCUHLorX8RCAA)
 
-    <img src=https://cselab.github.io/aphros/images/explorer/drop_breakup.png width=200>
+    <img src=https://cselab.github.io/aphros/images/explorer/drop_breakup.png width=150>
 
