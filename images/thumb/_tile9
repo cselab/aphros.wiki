@@ -1,0 +1,1 @@
+montage $(ls *.jpg | grep -v tile | grep -v slip) -tile 3x3 -geometry +0 tile9.jpg
