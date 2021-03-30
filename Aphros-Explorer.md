@@ -6,6 +6,10 @@ is encoded in the URL for easy sharing. The interactive version illustrates the 
 
 Contributions are welcome! Any GitHub user can add a configuration here.
 
+[<img src="https://cselab.github.io/aphros/images/thumb/hydro.jpg" width="100"> Multi-VOF](https://cselab.github.io/aphros/wasm/hydro.html)
+
+[<img src="https://cselab.github.io/aphros/images/thumb/electrochem.jpg" width="100"> Electrochemical reactor](https://cselab.github.io/aphros/wasm/electrochem.html)
+
 [<img src="images/thumb/cavity.jpg" width="100"> Lid-driven cavity](https://cselab.github.io/aphros/wasm/aphros.html?config=M4UwLgBMYE4JYDsDmExzAGxBARAGTgBMBaQ-ANxAQgGMBDc9ATxwChXRJCB7AVwCMsEctxiQAjAAZ2AMQBKAeQCyAZTwBJACIBROVHBRYiFI2C86GXK3nK1W3cNFoazCAG9ri1Rp16I-yEoaQIteEGAIYgASETEISQgYp09bHwd_TmEQYNpuDFEIqIBhQTDEooB3AAt0bGKYEEIU73s9AF9mu18rDgMeASEQAA8wKgl2TOh4ZAh-GgB9AAc6MCrcRAxEEFYKi0sEg_dWf35uIfiLhKlWDt2MS3FLo5Ozi8erq5BiADYb1jZelw-IJsABbXjvAB0khhAGYJgYpsYoJtCCAYBE2OD3vFoZJYcI4MAaNxgMxWLFIAkAEwJUF0c6UuAuMBMf5AA=)
 
 [<img src="images/thumb/cavity_slip.jpg" width="100"> Lid-driven cavity with free-slip walls](https://cselab.github.io/aphros/wasm/aphros.html?config=M4UwLgBMYE4JYDsDmEBudgFcCGAbCARAFCoD2MYcAxnGAJ4QDeRokqIVbemIwEAtAEYADBFEiW4NB0hVSucnwAkAYQBGuHhFUB3ABa0Q2lTBAATSWxkRSAB2w1KvCIJcuiAXyLFLEM6UwNIxAADzAQBEhBIl9oeGQINSoAfXswPUJEXEQQIh08fFEipiIIRNIQsSrxYU88grdi5jK1CqrXGpcQfgA2OuBs23zcfGbyyuLxbp6XWq8BuCGGsdbKjvbp2f7B4dHS8er2qd66nwBiCAAlIwBmACZhWtY_AKCIAFtMDoA6R-EbwR3ACsRCAA)
@@ -42,6 +46,3 @@ Contributions are welcome! Any GitHub user can add a configuration here.
 
 [<img src="images/thumb/dam.jpg" width="100"> Dam break](https://cselab.github.io/aphros/wasm/aphros.html?config=M4UwLgBMYE4JYDsDmExzAGxBARAEQEMBbCAIxhAIGscAoW0SaeZCANzmAFcCNda2AexhoAxugCeEAN60IUcOxCjIbXlxDAIAWgDMABgiGDchauWRRgjMK0ASAMKkMGiI4DuAC3TZHFACa0AL70Qi5E2ABmMAQqcIIIMqaMSirs6ppGEACMyYpsFhBWNjD2DkgUIImOFSBVeeZpggAOsehwmYb6AHQArMG0dAyKzIgopKIA-q1gnriIGIggtO68fF1ZADQQkXAYGJNskTkQ2568gjt7fNIQpqSCAB5ZG9mGA0Mpo6yI6IfHi2gwyYsDGEEBYGmBFm8wQiwQy3kD2eGy63QATEY-oN6MCIP5BFxnNhgHAkEQCFj9NTcikCUSsBAYJ5BNkqbTFPTiUyWZiOZAuYyiFw2T1qTS8YLsMLMWL9Pz8YTuShtLkAGIAJQA8gBZADKABkAJJ4ACiGrMqUgFQIHDAUkMdiQkqVjP8YDR8voX1BrGAi38IFK_HkKrZbJtdokgyAA===)
 
-[<img src="https://cselab.github.io/aphros/images/thumb/hydro.jpg" width="100"> Multi-VOF](https://cselab.github.io/aphros/wasm/hydro.html)
-
-[<img src="https://cselab.github.io/aphros/images/thumb/electrochem.jpg" width="100"> Electrochemical reactor](https://cselab.github.io/aphros/wasm/electrochem.html)
