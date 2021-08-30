@@ -1,0 +1,1 @@
+montage $(ls *.jpg | grep -v tile | head -n 16) -tile 4x4 -geometry +0 tile16.jpg
