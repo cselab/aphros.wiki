@@ -8,8 +8,6 @@ Parameters are described in the [documentation](https://cselab.github.io/aphros/
 
 ## Gallery of simulations
 
-Contributions are welcome! Any GitHub user can add a configuration here.
-
 [<img src="https://cselab.github.io/aphros/images/thumb/hydro.jpg" width="100"> Multi-VOF](https://cselab.github.io/aphros/wasm/hydro.html)
 
 [<img src="https://cselab.github.io/aphros/images/thumb/electrochem.jpg" width="100"> Electrochemical reactor](https://cselab.github.io/aphros/wasm/electrochem.html)
